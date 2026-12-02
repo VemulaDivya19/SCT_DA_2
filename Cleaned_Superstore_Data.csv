@@ -1,0 +1,199 @@
+Row ID,Order ID,Order Date,Ship Date,Ship Mode,Customer ID,Segment,Country,City,State,Postal Code,Region,Category,Sub-Category,Sales,Quantity,Discount,Profit
+1,CA-2024-100001,2024-05-07,2024-05-10,Same Day,CG-12001,Home Office,United States,Houston,Texas,77041,East,Technology,Copiers,108.48,8,0.0,28.23
+2,CA-2024-100002,2024-12-06,2024-12-10,Second Class,CG-12002,Consumer,United States,Houston,Texas,77041,West,Furniture,Chairs,942.72,1,0.3,-49.52
+3,CA-2024-100003,2024-12-23,2024-12-27,Second Class,CG-12003,Home Office,United States,Fort Lauderdale,Florida,33311,East,Technology,Machines,451.42,5,0.2,25.11
+4,CA-2024-100004,2024-10-09,2024-10-10,First Class,CG-12004,Home Office,United States,Los Angeles,California,90036,East,Furniture,Furnishings,230.89,7,0.3,-10.92
+5,CA-2024-100005,2024-08-04,2024-08-06,Standard Class,CG-12005,Corporate,United States,Los Angeles,California,90036,South,Furniture,Furnishings,501.26,4,0.1,39.71
+6,CA-2023-100006,2023-08-14,2023-08-18,Standard Class,CG-12006,Home Office,United States,Concord,North Carolina,28027,West,Office Supplies,Storage,57.29,8,0.0,12.17
+7,CA-2023-100007,2023-01-25,2023-01-26,First Class,CG-12007,Consumer,United States,Burlington,Vermont,00000,South,Office Supplies,Labels,737.05,8,0.3,-18.89
+8,CA-2024-100008,2024-11-05,2024-11-08,Standard Class,CG-12008,Consumer,United States,Henderson,Kentucky,42420,South,Technology,Machines,623.76,7,0.0,165.45
+9,CA-2024-100009,2024-05-03,2024-05-07,First Class,CG-12009,Corporate,United States,Houston,Texas,77041,Central,Technology,Machines,271.86,3,0.0,57.41
+10,CA-2023-100010,2023-07-27,2023-07-28,Second Class,CG-12010,Consumer,United States,Chicago,Illinois,60610,South,Furniture,Bookcases,414.75,3,0.2,27.09
+11,CA-2023-100011,2023-07-13,2023-07-16,Same Day,CG-12011,Corporate,United States,Chicago,Illinois,60610,East,Office Supplies,Appliances,204.86,7,0.2,11.53
+12,CA-2024-100012,2024-05-06,2024-05-10,Same Day,CG-12012,Corporate,United States,Burlington,Vermont,00000,Central,Furniture,Chairs,219.24,4,0.1,42.59
+14,CA-2024-100014,2024-03-10,2024-03-14,Second Class,CG-12014,Consumer,United States,Henderson,Kentucky,42420,East,Office Supplies,Appliances,896.62,6,0.3,-43.35
+15,CA-2024-100015,2024-12-07,2024-12-10,Second Class,CG-12015,Corporate,United States,Concord,North Carolina,28027,East,Furniture,Chairs,296.32,1,0.3,-7.9
+16,CA-2024-100016,2024-01-19,2024-01-21,First Class,CG-12016,Home Office,United States,Henderson,Kentucky,42420,South,Office Supplies,Appliances,511.42,6,0.3,-26.43
+17,CA-2024-100017,2024-08-05,2024-08-07,Standard Class,CG-12017,Consumer,United States,New York City,New York,10024,Central,Technology,Phones,607.35,1,0.0,119.75
+18,CA-2023-100018,2023-10-03,2023-10-06,Same Day,CG-12018,Home Office,United States,Fort Lauderdale,Florida,33311,East,Technology,Copiers,341.0,7,0.3,-22.96
+19,CA-2023-100019,2023-09-18,2023-09-21,Standard Class,CG-12019,Consumer,United States,Burlington,Vermont,00000,South,Furniture,Tables,835.31,3,0.2,45.69
+20,CA-2023-100020,2023-12-05,2023-12-09,Same Day,CG-12020,Home Office,United States,Henderson,Kentucky,42420,South,Furniture,Chairs,606.95,9,0.0,123.56
+21,CA-2023-100021,2023-04-11,2023-04-15,Same Day,CG-12021,Corporate,United States,Houston,Texas,77041,West,Office Supplies,Labels,749.29,8,0.3,-38.31
+22,CA-2024-100022,2024-02-02,2024-02-05,Second Class,CG-12022,Corporate,United States,Los Angeles,California,90036,West,Technology,Phones,624.58,9,0.3,-35.63
+23,CA-2024-100023,2024-01-16,2024-01-19,Standard Class,CG-12023,Corporate,United States,Henderson,Kentucky,42420,West,Technology,Machines,358.81,7,0.1,38.73
+24,CA-2024-100024,2024-11-27,2024-11-28,Same Day,CG-12024,Home Office,United States,Houston,Texas,77041,South,Technology,Accessories,484.97,1,0.0,85.74
+25,CA-2024-100025,2024-01-12,2024-01-14,Second Class,CG-12025,Consumer,United States,Henderson,Kentucky,42420,South,Technology,Copiers,906.92,5,0.1,113.34
+26,CA-2024-100026,2024-03-01,2024-03-04,Same Day,CG-12026,Corporate,United States,Seattle,Washington,98103,West,Furniture,Bookcases,300.83,7,0.0,59.06
+27,CA-2024-100027,2024-08-14,2024-08-16,First Class,CG-12027,Corporate,United States,Fort Lauderdale,Florida,33311,East,Office Supplies,Paper,590.03,6,0.2,18.47
+28,CA-2023-100028,2023-01-09,2023-01-11,Second Class,CG-12028,Consumer,United States,Houston,Texas,77041,South,Office Supplies,Labels,351.12,7,0.1,64.73
+29,CA-2024-100029,2024-04-01,2024-04-05,Standard Class,CG-12029,Corporate,United States,Concord,North Carolina,28027,South,Office Supplies,Labels,385.99,3,0.2,10.13
+30,CA-2024-100030,2024-03-25,2024-03-28,Second Class,CG-12030,Corporate,United States,New York City,New York,10024,East,Technology,Machines,933.02,6,0.1,178.35
+31,CA-2023-100031,2023-01-08,2023-01-12,Second Class,CG-12031,Corporate,United States,Seattle,Washington,98103,Central,Technology,Accessories,216.79,5,0.2,6.25
+32,CA-2023-100032,2023-04-16,2023-04-18,First Class,CG-12032,Corporate,United States,Houston,Texas,77041,Central,Technology,Machines,497.74,3,0.0,106.88
+33,CA-2024-100033,2024-07-09,2024-07-10,Standard Class,CG-12033,Corporate,United States,Seattle,Washington,98103,South,Office Supplies,Appliances,69.41,1,0.2,2.52
+34,CA-2023-100034,2023-01-16,2023-01-19,First Class,CG-12034,Corporate,United States,Seattle,Washington,98103,South,Furniture,Furnishings,629.4,5,0.1,109.24
+35,CA-2024-100035,2024-09-14,2024-09-15,Standard Class,CG-12035,Corporate,United States,New York City,New York,10024,South,Technology,Phones,103.04,4,0.0,23.87
+36,CA-2023-100036,2023-01-05,2023-01-07,First Class,CG-12036,Corporate,United States,Concord,North Carolina,28027,East,Furniture,Tables,590.82,5,0.3,-15.97
+37,CA-2023-100037,2023-08-05,2023-08-09,Same Day,CG-12037,Home Office,United States,Henderson,Kentucky,42420,South,Technology,Accessories,590.82,7,0.1,46.43
+38,CA-2023-100038,2023-01-19,2023-01-20,First Class,CG-12038,Consumer,United States,Henderson,Kentucky,42420,West,Office Supplies,Art,600.25,1,0.0,163.02
+39,CA-2023-100039,2023-03-18,2023-03-21,Standard Class,CG-12039,Corporate,United States,Los Angeles,California,90036,East,Technology,Accessories,81.56,8,0.0,25.7
+40,CA-2023-100040,2023-04-26,2023-04-28,Second Class,CG-12040,Consumer,United States,Chicago,Illinois,60610,South,Technology,Phones,603.06,8,0.3,-26.42
+41,CA-2023-100041,2023-08-03,2023-08-06,Same Day,CG-12041,Home Office,United States,Burlington,Vermont,00000,East,Office Supplies,Appliances,400.8,2,0.0,120.12
+42,CA-2023-100042,2023-07-13,2023-07-14,Same Day,CG-12042,Consumer,United States,Henderson,Kentucky,42420,East,Furniture,Furnishings,237.75,1,0.0,56.75
+43,CA-2024-100043,2024-01-04,2024-01-05,First Class,CG-12043,Home Office,United States,Fort Lauderdale,Florida,33311,East,Furniture,Tables,861.53,9,0.2,58.63
+44,CA-2024-100044,2024-05-03,2024-05-04,Same Day,CG-12044,Consumer,United States,Seattle,Washington,98103,Central,Technology,Copiers,532.71,5,0.3,-36.0
+45,CA-2023-100045,2023-10-05,2023-10-08,Standard Class,CG-12045,Corporate,United States,Chicago,Illinois,60610,South,Furniture,Bookcases,525.43,2,0.2,16.52
+46,CA-2023-100046,2023-07-14,2023-07-18,Second Class,CG-12046,Consumer,United States,New York City,New York,10024,West,Furniture,Bookcases,83.03,2,0.2,4.71
+47,CA-2024-100047,2024-01-22,2024-01-23,Standard Class,CG-12047,Home Office,United States,Houston,Texas,77041,Central,Office Supplies,Art,900.68,9,0.0,265.26
+48,CA-2024-100048,2024-07-27,2024-07-28,Same Day,CG-12048,Corporate,United States,New York City,New York,10024,East,Furniture,Furnishings,323.79,3,0.0,41.3
+49,CA-2023-100049,2023-07-01,2023-07-02,Second Class,CG-12049,Consumer,United States,Burlington,Vermont,00000,East,Furniture,Tables,237.07,9,0.2,11.02
+50,CA-2023-100050,2023-06-21,2023-06-25,Standard Class,CG-12050,Home Office,United States,Seattle,Washington,98103,West,Furniture,Chairs,84.0,3,0.2,5.76
+51,CA-2024-100051,2024-05-22,2024-05-25,Same Day,CG-12051,Corporate,United States,Henderson,Kentucky,42420,South,Furniture,Chairs,857.58,9,0.2,32.28
+52,CA-2024-100052,2024-10-08,2024-10-12,First Class,CG-12052,Corporate,United States,Concord,North Carolina,28027,Central,Furniture,Furnishings,560.72,5,0.0,102.89
+53,CA-2023-100053,2023-05-20,2023-05-24,First Class,CG-12053,Consumer,United States,Henderson,Kentucky,42420,Central,Furniture,Bookcases,268.35,3,0.0,90.33
+54,CA-2023-100054,2023-02-27,2023-02-28,Same Day,CG-12054,Home Office,United States,Houston,Texas,77041,West,Furniture,Chairs,39.65,1,0.1,7.31
+55,CA-2023-100055,2023-06-27,2023-06-28,Second Class,CG-12055,Consumer,United States,Burlington,Vermont,00000,South,Technology,Phones,798.84,2,0.0,174.41
+56,CA-2024-100056,2024-05-05,2024-05-08,Standard Class,CG-12056,Home Office,United States,Henderson,Kentucky,42420,West,Technology,Accessories,534.33,5,0.0,180.38
+57,CA-2023-100057,2023-01-19,2023-01-20,Standard Class,CG-12057,Home Office,United States,Burlington,Vermont,00000,South,Furniture,Chairs,208.76,1,0.0,61.65
+58,CA-2023-100058,2023-06-22,2023-06-25,Standard Class,CG-12058,Corporate,United States,Los Angeles,California,90036,Central,Technology,Accessories,302.77,1,0.1,62.27
+59,CA-2024-100059,2024-05-21,2024-05-23,Standard Class,CG-12059,Corporate,United States,Chicago,Illinois,60610,East,Furniture,Bookcases,767.72,7,0.1,121.55
+60,CA-2023-100060,2023-02-20,2023-02-22,Second Class,CG-12060,Consumer,United States,Fort Lauderdale,Florida,33311,South,Office Supplies,Storage,436.6,7,0.1,83.57
+61,CA-2024-100061,2024-12-20,2024-12-21,First Class,CG-12061,Home Office,United States,Henderson,Kentucky,42420,South,Office Supplies,Labels,931.33,5,0.1,111.18
+62,CA-2024-100062,2024-07-23,2024-07-26,Same Day,CG-12062,Consumer,United States,Burlington,Vermont,00000,Central,Technology,Machines,389.28,8,0.3,-12.92
+63,CA-2023-100063,2023-10-19,2023-10-20,Second Class,CG-12063,Consumer,United States,Los Angeles,California,90036,South,Technology,Machines,172.95,6,0.0,42.97
+64,CA-2024-100064,2024-01-14,2024-01-15,First Class,CG-12064,Corporate,United States,Los Angeles,California,90036,Central,Office Supplies,Paper,315.68,9,0.2,16.81
+65,CA-2023-100065,2023-10-04,2023-10-08,Same Day,CG-12000,Corporate,United States,Henderson,Kentucky,42420,East,Technology,Copiers,714.62,4,0.2,35.12
+66,CA-2023-100066,2023-08-02,2023-08-04,First Class,CG-12001,Home Office,United States,Chicago,Illinois,60610,East,Office Supplies,Binders,49.3,8,0.2,2.82
+67,CA-2023-100067,2023-10-06,2023-10-09,Standard Class,CG-12002,Home Office,United States,Los Angeles,California,90036,West,Technology,Machines,241.71,9,0.2,10.15
+68,CA-2023-100068,2023-10-12,2023-10-13,Second Class,CG-12003,Consumer,United States,New York City,New York,10024,East,Furniture,Tables,335.64,9,0.3,-13.75
+69,CA-2024-100069,2024-02-15,2024-02-19,Standard Class,CG-12004,Corporate,United States,New York City,New York,10024,South,Technology,Copiers,418.6,3,0.1,47.43
+70,CA-2024-100070,2024-11-13,2024-11-14,Standard Class,CG-12005,Home Office,United States,Houston,Texas,77041,South,Office Supplies,Art,888.0,5,0.1,93.61
+71,CA-2023-100071,2023-07-09,2023-07-12,First Class,CG-12006,Corporate,United States,Houston,Texas,77041,East,Office Supplies,Art,505.42,8,0.0,174.89
+72,CA-2024-100072,2024-06-17,2024-06-21,Same Day,CG-12007,Corporate,United States,New York City,New York,10024,Central,Technology,Copiers,690.91,9,0.1,103.75
+73,CA-2024-100073,2024-06-26,2024-06-28,First Class,CG-12008,Consumer,United States,Seattle,Washington,98103,East,Furniture,Furnishings,412.78,1,0.3,-14.82
+74,CA-2023-100074,2023-11-04,2023-11-07,Second Class,CG-12009,Home Office,United States,Seattle,Washington,98103,East,Office Supplies,Paper,570.28,6,0.1,77.74
+75,CA-2023-100075,2023-02-20,2023-02-23,Same Day,CG-12010,Corporate,United States,Houston,Texas,77041,Central,Office Supplies,Appliances,652.21,1,0.0,168.93
+76,CA-2024-100076,2024-05-12,2024-05-14,First Class,CG-12011,Consumer,United States,Henderson,Kentucky,42420,South,Technology,Accessories,887.3,9,0.1,88.26
+77,CA-2023-100077,2023-11-09,2023-11-11,First Class,CG-12012,Home Office,United States,Houston,Texas,77041,East,Office Supplies,Binders,762.57,3,0.0,127.3
+79,CA-2023-100079,2023-01-25,2023-01-26,Same Day,CG-12014,Home Office,United States,Chicago,Illinois,60610,Central,Office Supplies,Labels,381.04,2,0.1,32.0
+80,CA-2023-100080,2023-03-07,2023-03-11,Second Class,CG-12015,Corporate,United States,New York City,New York,10024,Central,Technology,Accessories,663.63,4,0.2,42.83
+81,CA-2023-100081,2023-09-01,2023-09-02,Standard Class,CG-12016,Corporate,United States,New York City,New York,10024,West,Technology,Copiers,742.96,1,0.1,76.24
+82,CA-2023-100082,2023-06-06,2023-06-09,Second Class,CG-12017,Consumer,United States,Henderson,Kentucky,42420,West,Technology,Accessories,369.2,8,0.3,-15.83
+83,CA-2023-100083,2023-11-19,2023-11-23,Standard Class,CG-12018,Corporate,United States,Los Angeles,California,90036,East,Technology,Copiers,522.45,5,0.3,-17.33
+84,CA-2023-100084,2023-02-25,2023-02-28,Same Day,CG-12019,Consumer,United States,Houston,Texas,77041,South,Technology,Machines,693.9,4,0.3,-39.1
+85,CA-2023-100085,2023-12-26,2023-12-28,First Class,CG-12020,Consumer,United States,Henderson,Kentucky,42420,East,Technology,Accessories,87.3,8,0.0,29.09
+86,CA-2023-100086,2023-06-23,2023-06-24,Second Class,CG-12021,Home Office,United States,Concord,North Carolina,28027,West,Furniture,Bookcases,828.35,7,0.2,42.75
+87,CA-2024-100087,2024-09-21,2024-09-22,Standard Class,CG-12022,Corporate,United States,Concord,North Carolina,28027,Central,Furniture,Bookcases,121.84,4,0.0,38.9
+88,CA-2024-100088,2024-11-17,2024-11-20,First Class,CG-12023,Corporate,United States,Los Angeles,California,90036,West,Office Supplies,Art,45.71,3,0.1,4.52
+89,CA-2023-100089,2023-10-18,2023-10-19,Standard Class,CG-12024,Corporate,United States,New York City,New York,10024,South,Furniture,Bookcases,181.46,4,0.0,28.75
+90,CA-2023-100090,2023-01-07,2023-01-11,First Class,CG-12025,Corporate,United States,Houston,Texas,77041,South,Technology,Phones,77.72,7,0.2,2.68
+91,CA-2024-100091,2024-08-19,2024-08-20,Second Class,CG-12026,Corporate,United States,Henderson,Kentucky,42420,East,Office Supplies,Appliances,740.12,2,0.1,108.91
+92,CA-2023-100092,2023-01-08,2023-01-11,Second Class,CG-12027,Home Office,United States,Concord,North Carolina,28027,Central,Office Supplies,Art,899.62,3,0.1,131.42
+93,CA-2023-100093,2023-01-25,2023-01-28,Second Class,CG-12028,Home Office,United States,Houston,Texas,77041,Central,Office Supplies,Appliances,231.05,8,0.1,27.91
+94,CA-2024-100094,2024-02-03,2024-02-07,Same Day,CG-12029,Consumer,United States,Houston,Texas,77041,East,Furniture,Furnishings,690.32,8,0.1,129.14
+95,CA-2024-100095,2024-02-07,2024-02-10,First Class,CG-12030,Consumer,United States,Chicago,Illinois,60610,South,Furniture,Chairs,703.07,5,0.2,21.46
+96,CA-2023-100096,2023-05-20,2023-05-22,Same Day,CG-12031,Consumer,United States,Henderson,Kentucky,42420,West,Office Supplies,Storage,786.48,3,0.2,20.87
+97,CA-2024-100097,2024-02-21,2024-02-24,Standard Class,CG-12032,Corporate,United States,Burlington,Vermont,00000,South,Office Supplies,Paper,901.8,6,0.3,-28.23
+98,CA-2023-100098,2023-01-18,2023-01-19,First Class,CG-12033,Consumer,United States,Chicago,Illinois,60610,East,Technology,Accessories,266.21,8,0.1,42.73
+99,CA-2023-100099,2023-10-26,2023-10-27,Same Day,CG-12034,Consumer,United States,Concord,North Carolina,28027,East,Office Supplies,Art,661.29,5,0.2,41.01
+100,CA-2023-100100,2023-01-05,2023-01-07,Second Class,CG-12035,Home Office,United States,Los Angeles,California,90036,West,Furniture,Chairs,790.81,7,0.0,100.81
+101,CA-2023-100101,2023-02-12,2023-02-13,Standard Class,CG-12036,Corporate,United States,Houston,Texas,77041,East,Technology,Accessories,477.15,1,0.1,61.83
+102,CA-2023-100102,2023-11-01,2023-11-02,Same Day,CG-12037,Consumer,United States,New York City,New York,10024,Central,Office Supplies,Binders,578.95,5,0.2,22.0
+103,CA-2023-100103,2023-06-02,2023-06-05,Standard Class,CG-12038,Home Office,United States,Fort Lauderdale,Florida,33311,South,Technology,Copiers,907.07,6,0.0,212.11
+104,CA-2024-100104,2024-11-17,2024-11-20,Second Class,CG-12039,Consumer,United States,Concord,North Carolina,28027,West,Technology,Machines,573.05,2,0.0,171.03
+105,CA-2024-100105,2024-11-08,2024-11-09,Same Day,CG-12040,Home Office,United States,Burlington,Vermont,00000,East,Furniture,Bookcases,245.39,3,0.1,44.89
+106,CA-2023-100106,2023-05-12,2023-05-15,Second Class,CG-12041,Home Office,United States,Fort Lauderdale,Florida,33311,South,Office Supplies,Storage,914.56,1,0.1,153.85
+107,CA-2023-100107,2023-05-17,2023-05-18,Second Class,CG-12042,Home Office,United States,Houston,Texas,77041,Central,Office Supplies,Art,662.28,6,0.3,-24.0
+108,CA-2024-100108,2024-01-23,2024-01-24,First Class,CG-12043,Consumer,United States,Chicago,Illinois,60610,Central,Office Supplies,Labels,457.45,7,0.1,41.75
+109,CA-2023-100109,2023-02-20,2023-02-23,Same Day,CG-12044,Home Office,United States,Chicago,Illinois,60610,South,Office Supplies,Art,313.36,7,0.0,85.01
+110,CA-2024-100110,2024-05-11,2024-05-13,Same Day,CG-12045,Consumer,United States,Fort Lauderdale,Florida,33311,East,Furniture,Chairs,692.66,7,0.2,42.38
+111,CA-2023-100111,2023-01-16,2023-01-18,Standard Class,CG-12046,Corporate,United States,Los Angeles,California,90036,Central,Furniture,Bookcases,834.68,2,0.2,38.22
+112,CA-2023-100112,2023-03-27,2023-03-28,Same Day,CG-12047,Consumer,United States,Los Angeles,California,90036,South,Technology,Phones,342.92,1,0.0,45.77
+113,CA-2023-100113,2023-07-20,2023-07-21,Standard Class,CG-12048,Corporate,United States,Burlington,Vermont,00000,South,Technology,Phones,238.26,3,0.0,48.79
+114,CA-2023-100114,2023-09-16,2023-09-17,Same Day,CG-12049,Home Office,United States,Seattle,Washington,98103,East,Office Supplies,Paper,938.52,9,0.2,39.69
+115,CA-2023-100115,2023-11-06,2023-11-10,Standard Class,CG-12050,Consumer,United States,Seattle,Washington,98103,Central,Furniture,Bookcases,841.73,8,0.2,55.27
+116,CA-2023-100116,2023-06-21,2023-06-22,Second Class,CG-12051,Corporate,United States,Concord,North Carolina,28027,Central,Technology,Copiers,127.52,2,0.0,22.27
+117,CA-2023-100117,2023-06-15,2023-06-16,First Class,CG-12052,Corporate,United States,Seattle,Washington,98103,Central,Office Supplies,Appliances,499.57,4,0.1,72.88
+118,CA-2024-100118,2024-08-03,2024-08-06,Second Class,CG-12053,Corporate,United States,Henderson,Kentucky,42420,West,Office Supplies,Storage,224.85,8,0.0,55.27
+119,CA-2023-100119,2023-08-03,2023-08-07,Standard Class,CG-12054,Consumer,United States,Burlington,Vermont,00000,Central,Office Supplies,Art,460.69,3,0.0,145.92
+120,CA-2024-100120,2024-08-15,2024-08-19,Same Day,CG-12055,Consumer,United States,Los Angeles,California,90036,South,Furniture,Bookcases,665.49,2,0.1,136.35
+121,CA-2023-100121,2023-02-08,2023-02-12,Same Day,CG-12056,Corporate,United States,Henderson,Kentucky,42420,South,Furniture,Bookcases,497.53,3,0.1,75.69
+122,CA-2023-100122,2023-06-24,2023-06-28,Second Class,CG-12057,Consumer,United States,Henderson,Kentucky,42420,Central,Technology,Phones,630.65,1,0.2,40.38
+123,CA-2023-100123,2023-10-04,2023-10-07,Standard Class,CG-12058,Consumer,United States,Seattle,Washington,98103,Central,Furniture,Bookcases,718.79,7,0.0,232.31
+124,CA-2024-100124,2024-07-18,2024-07-20,Standard Class,CG-12059,Home Office,United States,Seattle,Washington,98103,West,Technology,Machines,793.05,7,0.1,90.21
+125,CA-2023-100125,2023-02-24,2023-02-27,Second Class,CG-12060,Corporate,United States,Houston,Texas,77041,Central,Furniture,Bookcases,135.1,3,0.1,10.47
+126,CA-2024-100126,2024-06-04,2024-06-08,Same Day,CG-12061,Corporate,United States,Seattle,Washington,98103,West,Technology,Accessories,735.75,4,0.2,23.9
+127,CA-2024-100127,2024-06-26,2024-06-28,Second Class,CG-12062,Home Office,United States,Henderson,Kentucky,42420,West,Office Supplies,Paper,812.01,4,0.2,25.05
+128,CA-2024-100128,2024-03-11,2024-03-14,First Class,CG-12063,Consumer,United States,New York City,New York,10024,West,Technology,Phones,431.92,2,0.0,145.76
+129,CA-2024-100129,2024-11-20,2024-11-22,First Class,CG-12064,Consumer,United States,Chicago,Illinois,60610,East,Technology,Machines,737.59,4,0.1,68.4
+130,CA-2024-100130,2024-11-20,2024-11-23,Same Day,CG-12000,Corporate,United States,Seattle,Washington,98103,Central,Furniture,Bookcases,271.39,3,0.2,11.78
+131,CA-2024-100131,2024-01-25,2024-01-28,Second Class,CG-12001,Consumer,United States,Fort Lauderdale,Florida,33311,West,Office Supplies,Appliances,541.17,8,0.3,-18.05
+132,CA-2023-100132,2023-04-07,2023-04-08,First Class,CG-12002,Corporate,United States,Los Angeles,California,90036,Central,Technology,Machines,137.71,5,0.3,-9.15
+133,CA-2024-100133,2024-01-12,2024-01-16,Standard Class,CG-12003,Consumer,United States,Chicago,Illinois,60610,West,Furniture,Chairs,537.12,9,0.3,-14.98
+134,CA-2024-100134,2024-08-21,2024-08-23,Second Class,CG-12004,Consumer,United States,Henderson,Kentucky,42420,South,Office Supplies,Art,381.98,6,0.3,-20.84
+135,CA-2023-100135,2023-11-22,2023-11-26,Same Day,CG-12005,Corporate,United States,Houston,Texas,77041,East,Office Supplies,Labels,151.44,9,0.1,14.27
+136,CA-2024-100136,2024-02-01,2024-02-02,Standard Class,CG-12006,Home Office,United States,Houston,Texas,77041,East,Furniture,Chairs,97.16,1,0.0,13.86
+137,CA-2023-100137,2023-02-10,2023-02-14,Standard Class,CG-12007,Consumer,United States,Los Angeles,California,90036,Central,Office Supplies,Storage,112.77,3,0.2,2.98
+138,CA-2024-100138,2024-02-12,2024-02-16,First Class,CG-12008,Home Office,United States,Burlington,Vermont,00000,Central,Technology,Copiers,682.67,4,0.1,107.63
+139,CA-2023-100139,2023-10-03,2023-10-04,Same Day,CG-12009,Consumer,United States,New York City,New York,10024,West,Office Supplies,Storage,168.34,2,0.1,26.11
+140,CA-2024-100140,2024-07-14,2024-07-15,First Class,CG-12010,Corporate,United States,Fort Lauderdale,Florida,33311,East,Furniture,Tables,185.28,7,0.0,50.62
+141,CA-2023-100141,2023-05-24,2023-05-27,Standard Class,CG-12011,Home Office,United States,New York City,New York,10024,Central,Office Supplies,Art,623.05,3,0.2,21.76
+142,CA-2023-100142,2023-05-26,2023-05-28,Same Day,CG-12012,Corporate,United States,Henderson,Kentucky,42420,West,Furniture,Tables,412.84,4,0.3,-17.21
+143,CA-2023-100143,2023-04-26,2023-04-28,Standard Class,CG-12013,Home Office,United States,Burlington,Vermont,00000,East,Technology,Copiers,470.04,2,0.2,30.8
+144,CA-2023-100144,2023-12-03,2023-12-05,Same Day,CG-12014,Corporate,United States,New York City,New York,10024,Central,Technology,Machines,605.51,1,0.2,36.28
+145,CA-2023-100145,2023-07-05,2023-07-07,Standard Class,CG-12015,Home Office,United States,Los Angeles,California,90036,West,Office Supplies,Binders,475.28,6,0.3,-20.54
+146,CA-2023-100146,2023-11-25,2023-11-28,Same Day,CG-12016,Consumer,United States,Henderson,Kentucky,42420,Central,Office Supplies,Paper,256.35,5,0.0,50.8
+147,CA-2024-100147,2024-06-14,2024-06-16,Same Day,CG-12017,Home Office,United States,Fort Lauderdale,Florida,33311,South,Technology,Machines,434.61,9,0.0,98.28
+148,CA-2023-100148,2023-04-25,2023-04-26,Same Day,CG-12018,Home Office,United States,New York City,New York,10024,Central,Furniture,Bookcases,348.54,5,0.0,109.77
+149,CA-2024-100149,2024-02-14,2024-02-15,First Class,CG-12019,Home Office,United States,Concord,North Carolina,28027,East,Office Supplies,Binders,511.64,4,0.1,41.09
+150,CA-2023-100150,2023-01-17,2023-01-19,First Class,CG-12020,Home Office,United States,Seattle,Washington,98103,East,Furniture,Bookcases,658.47,4,0.0,153.41
+151,CA-2023-100151,2023-09-07,2023-09-11,Same Day,CG-12021,Home Office,United States,Los Angeles,California,90036,South,Office Supplies,Labels,497.08,2,0.2,27.34
+152,CA-2024-100152,2024-02-10,2024-02-13,Second Class,CG-12022,Corporate,United States,Concord,North Carolina,28027,West,Office Supplies,Appliances,166.83,5,0.0,48.29
+153,CA-2023-100153,2023-01-23,2023-01-25,Same Day,CG-12023,Home Office,United States,Los Angeles,California,90036,South,Technology,Accessories,364.97,2,0.1,57.81
+154,CA-2024-100154,2024-09-14,2024-09-15,Standard Class,CG-12024,Corporate,United States,Houston,Texas,77041,South,Furniture,Furnishings,576.57,5,0.3,-31.31
+155,CA-2023-100155,2023-09-01,2023-09-02,Second Class,CG-12025,Home Office,United States,New York City,New York,10024,South,Office Supplies,Storage,829.15,9,0.0,209.43
+156,CA-2023-100156,2023-04-06,2023-04-08,First Class,CG-12026,Consumer,United States,New York City,New York,10024,South,Office Supplies,Appliances,857.79,9,0.2,38.26
+157,CA-2023-100157,2023-09-21,2023-09-22,Same Day,CG-12027,Consumer,United States,Chicago,Illinois,60610,West,Office Supplies,Paper,357.64,7,0.2,20.13
+158,CA-2024-100158,2024-03-12,2024-03-14,Standard Class,CG-12028,Corporate,United States,Henderson,Kentucky,42420,West,Furniture,Bookcases,563.9,8,0.1,91.21
+159,CA-2024-100159,2024-02-06,2024-02-07,Same Day,CG-12029,Consumer,United States,Houston,Texas,77041,Central,Technology,Phones,775.87,9,0.3,-24.6
+160,CA-2024-100160,2024-06-14,2024-06-18,Same Day,CG-12030,Home Office,United States,Chicago,Illinois,60610,West,Technology,Machines,908.41,5,0.2,40.32
+161,CA-2023-100161,2023-11-19,2023-11-23,Second Class,CG-12031,Consumer,United States,Concord,North Carolina,28027,South,Technology,Phones,888.7,6,0.2,26.27
+162,CA-2024-100162,2024-08-16,2024-08-20,Standard Class,CG-12032,Consumer,United States,Fort Lauderdale,Florida,33311,East,Office Supplies,Art,685.99,2,0.0,236.5
+163,CA-2023-100163,2023-07-24,2023-07-26,Standard Class,CG-12033,Home Office,United States,Chicago,Illinois,60610,East,Technology,Machines,188.19,8,0.3,-8.3
+164,CA-2023-100164,2023-10-15,2023-10-16,Second Class,CG-12034,Corporate,United States,Houston,Texas,77041,West,Furniture,Furnishings,577.51,6,0.0,187.08
+165,CA-2023-100165,2023-10-25,2023-10-27,Same Day,CG-12035,Corporate,United States,Houston,Texas,77041,South,Technology,Accessories,856.52,1,0.1,93.8
+166,CA-2024-100166,2024-10-25,2024-10-28,First Class,CG-12036,Consumer,United States,Chicago,Illinois,60610,Central,Technology,Copiers,598.31,1,0.2,30.75
+167,CA-2024-100167,2024-05-17,2024-05-21,First Class,CG-12037,Corporate,United States,Chicago,Illinois,60610,West,Office Supplies,Labels,306.97,3,0.3,-10.52
+168,CA-2024-100168,2024-09-02,2024-09-05,Second Class,CG-12038,Home Office,United States,Burlington,Vermont,00000,West,Office Supplies,Appliances,573.24,2,0.2,25.75
+169,CA-2023-100169,2023-08-14,2023-08-18,Same Day,CG-12039,Consumer,United States,Chicago,Illinois,60610,West,Furniture,Tables,692.26,7,0.0,98.9
+170,CA-2024-100170,2024-01-27,2024-01-28,Second Class,CG-12040,Home Office,United States,Houston,Texas,77041,South,Technology,Phones,592.04,1,0.3,-16.6
+171,CA-2023-100171,2023-08-18,2023-08-20,First Class,CG-12041,Corporate,United States,New York City,New York,10024,East,Furniture,Furnishings,230.83,3,0.1,38.17
+172,CA-2024-100172,2024-07-20,2024-07-22,First Class,CG-12042,Home Office,United States,Los Angeles,California,90036,West,Furniture,Tables,540.75,4,0.0,88.92
+173,CA-2024-100173,2024-07-16,2024-07-17,Standard Class,CG-12043,Consumer,United States,Burlington,Vermont,00000,Central,Technology,Copiers,296.3,8,0.3,-13.74
+174,CA-2024-100174,2024-05-20,2024-05-24,Standard Class,CG-12044,Corporate,United States,New York City,New York,10024,East,Technology,Copiers,519.86,9,0.1,75.55
+175,CA-2024-100175,2024-05-16,2024-05-18,Second Class,CG-12045,Corporate,United States,Henderson,Kentucky,42420,West,Technology,Copiers,163.95,4,0.0,28.88
+176,CA-2023-100176,2023-09-01,2023-09-04,First Class,CG-12046,Corporate,United States,Burlington,Vermont,00000,Central,Furniture,Chairs,386.18,7,0.1,60.28
+177,CA-2024-100177,2024-12-05,2024-12-07,Second Class,CG-12047,Home Office,United States,New York City,New York,10024,East,Office Supplies,Art,483.58,1,0.1,71.5
+178,CA-2023-100178,2023-03-16,2023-03-20,Standard Class,CG-12048,Home Office,United States,New York City,New York,10024,East,Office Supplies,Paper,780.52,5,0.2,25.61
+179,CA-2024-100179,2024-10-25,2024-10-26,Second Class,CG-12049,Corporate,United States,Los Angeles,California,90036,South,Office Supplies,Binders,463.2,1,0.3,-24.22
+180,CA-2023-100180,2023-03-03,2023-03-05,Standard Class,CG-12050,Consumer,United States,Concord,North Carolina,28027,Central,Office Supplies,Paper,151.86,5,0.1,12.79
+181,CA-2024-100181,2024-02-06,2024-02-07,First Class,CG-12051,Home Office,United States,Concord,North Carolina,28027,West,Furniture,Furnishings,31.54,2,0.3,-1.31
+182,CA-2024-100182,2024-02-11,2024-02-12,First Class,CG-12052,Consumer,United States,Burlington,Vermont,00000,West,Technology,Accessories,594.23,9,0.2,21.25
+183,CA-2024-100183,2024-07-16,2024-07-20,Second Class,CG-12053,Home Office,United States,Fort Lauderdale,Florida,33311,South,Office Supplies,Paper,592.88,4,0.2,20.93
+184,CA-2023-100184,2023-12-06,2023-12-08,Second Class,CG-12054,Home Office,United States,Concord,North Carolina,28027,Central,Furniture,Furnishings,137.21,4,0.2,6.21
+185,CA-2023-100185,2023-07-05,2023-07-07,Second Class,CG-12055,Corporate,United States,New York City,New York,10024,East,Technology,Copiers,916.17,7,0.1,85.26
+186,CA-2023-100186,2023-10-24,2023-10-25,Second Class,CG-12056,Consumer,United States,Chicago,Illinois,60610,East,Technology,Phones,216.21,5,0.1,23.26
+187,CA-2023-100187,2023-01-03,2023-01-07,Second Class,CG-12057,Corporate,United States,Concord,North Carolina,28027,East,Furniture,Bookcases,619.09,5,0.3,-22.89
+188,CA-2023-100188,2023-08-03,2023-08-04,Second Class,CG-12058,Consumer,United States,Los Angeles,California,90036,West,Office Supplies,Binders,383.84,6,0.1,69.47
+189,CA-2024-100189,2024-09-01,2024-09-05,Same Day,CG-12059,Consumer,United States,Burlington,Vermont,00000,South,Furniture,Furnishings,86.45,1,0.1,17.34
+190,CA-2024-100190,2024-08-27,2024-08-28,Second Class,CG-12060,Home Office,United States,Los Angeles,California,90036,West,Technology,Machines,227.21,1,0.3,-10.29
+191,CA-2024-100191,2024-08-13,2024-08-14,First Class,CG-12061,Consumer,United States,Seattle,Washington,98103,West,Furniture,Tables,712.7,1,0.0,217.72
+192,CA-2023-100192,2023-11-20,2023-11-23,Second Class,CG-12062,Corporate,United States,Concord,North Carolina,28027,East,Furniture,Furnishings,633.38,3,0.2,27.58
+193,CA-2023-100193,2023-08-08,2023-08-09,Standard Class,CG-12063,Corporate,United States,Henderson,Kentucky,42420,West,Office Supplies,Paper,372.11,2,0.2,11.34
+194,CA-2023-100194,2023-02-10,2023-02-14,Second Class,CG-12064,Home Office,United States,Chicago,Illinois,60610,South,Furniture,Bookcases,288.79,8,0.1,45.12
+195,CA-2023-100195,2023-08-18,2023-08-19,Standard Class,CG-12000,Consumer,United States,Henderson,Kentucky,42420,South,Office Supplies,Art,362.98,9,0.1,73.44
+196,CA-2023-100196,2023-08-21,2023-08-23,Second Class,CG-12001,Home Office,United States,Henderson,Kentucky,42420,East,Technology,Accessories,777.91,7,0.2,49.08
+197,CA-2024-100197,2024-08-14,2024-08-16,Standard Class,CG-12002,Consumer,United States,Seattle,Washington,98103,West,Furniture,Bookcases,740.98,6,0.1,154.07
+198,CA-2024-100198,2024-04-27,2024-04-28,Standard Class,CG-12003,Home Office,United States,Seattle,Washington,98103,West,Office Supplies,Storage,471.65,7,0.3,-19.06
+199,CA-2023-100199,2023-03-22,2023-03-25,Same Day,CG-12004,Consumer,United States,Houston,Texas,77041,Central,Furniture,Bookcases,659.11,7,0.3,-35.35
+200,CA-2023-100200,2023-01-12,2023-01-15,Standard Class,CG-12005,Corporate,United States,Houston,Texas,77041,Central,Office Supplies,Storage,942.34,8,0.2,40.58
